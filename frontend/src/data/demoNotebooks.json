@@ -1,0 +1,3088 @@
+{
+  "en": {
+    "notebook_id": "nb_123fbc0e783f",
+    "schema_version": "1.0",
+    "language": "en",
+    "question": "Let the line x + y = 1 meet the circle x\u00b2 + y\u00b2 = 4 at points A and B. If the line perpendicular to AB and passing through the midpoint of chord AB intersects the circle at C and D, then find the area of quadrilateral ADBC.",
+    "givens": [
+      "Circle equation: x\u00b2 + y\u00b2 = 4 (center O(0, 0), radius r = 2)",
+      "Line equation: x + y = 1 meets the circle at A and B",
+      "Line perpendicular to AB through midpoint M of AB meets circle at C and D"
+    ],
+    "unknowns": [
+      "Area of quadrilateral ADBC"
+    ],
+    "final_answer": "2\u221a14 sq. units",
+    "verification_steps": [
+      "Midpoint M(1/2, 1/2) satisfies both x + y = 1 and perpendicular y = x.",
+      "Perpendicular bisector y = x passes through center O(0, 0), confirming |CD| = 2r = 4.",
+      "Distance d = OM = 1/\u221a2 gives |AM| = \u221a(4 - 1/2) = \u221a(7/2) and |AB| = \u221a14.",
+      "Area(ADBC) = 1/2 \u00b7 |AB| \u00b7 |CD| = 1/2 \u00b7 \u221a14 \u00b7 4 = 2\u221a14."
+    ],
+    "pages": [
+      {
+        "page_id": "page_1",
+        "page_number": 1,
+        "title": "Step 1: Understanding What the Question Asks",
+        "stage_goal": "Identify the given curves, points of intersection, and the target area.",
+        "segments": [
+          {
+            "segment_id": "p1_seg1",
+            "narration_text": "1. Understanding the Question. Before jumping into formulas, let us unpack every piece of geometric information given to us.",
+            "audio_url": "/demo-audio/en_51c31492d8c12cc2fda12e18.wav",
+            "audio_duration_ms": 8341,
+            "operations": [
+              {
+                "op_id": "p1_op1",
+                "semantic_id": "p1_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2433,
+                "payload": {
+                  "text": "1. Understanding the Question",
+                  "pageBadge": "Stage 1 of 7"
+                }
+              },
+              {
+                "op_id": "p1_op2",
+                "semantic_id": "p1_intro",
+                "op_type": "reveal_text",
+                "start_offset_ms": 2607,
+                "duration_ms": 5213,
+                "payload": {
+                  "text": "Before jumping into formulas, let us unpack every piece of geometric information given to us:",
+                  "tone": "normal"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p1_seg2",
+            "narration_text": "First, we are given the circle x squared plus y squared equals 4, which has center O at (0, 0) and radius r equals 2.",
+            "audio_url": "/demo-audio/en_a7bcf2f6c0c4ba2b5f8aae17.wav",
+            "audio_duration_ms": 8853,
+            "operations": [
+              {
+                "op_id": "p1_op3",
+                "semantic_id": "eq_circle",
+                "op_type": "render_equation",
+                "start_offset_ms": 177,
+                "duration_ms": 6374,
+                "payload": {
+                  "latex": "\\text{Circle: } \\; x^2 + y^2 = 4 \\quad \\Rightarrow \\quad O = (0,0),\\; r = 2",
+                  "label": "Given Circle",
+                  "tone": "blue"
+                }
+              },
+              {
+                "op_id": "p1_op3_ul",
+                "semantic_id": "p1_hl_circle",
+                "op_type": "underline_expression",
+                "start_offset_ms": 6551,
+                "duration_ms": 1771,
+                "payload": {
+                  "target_id": "eq_circle",
+                  "color": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p1_1",
+                "gesture": "point_at",
+                "target_id": "eq_circle",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3187,
+                "duration_ms": 4958
+              }
+            ]
+          },
+          {
+            "segment_id": "p1_seg3",
+            "narration_text": "Second, a straight line x plus y equals 1 cuts this circle at two points A and B.",
+            "audio_url": "/demo-audio/en_2976aee0862f42e05969fab2.wav",
+            "audio_duration_ms": 5952,
+            "operations": [
+              {
+                "op_id": "p1_op4",
+                "semantic_id": "eq_line",
+                "op_type": "render_equation",
+                "start_offset_ms": 142,
+                "duration_ms": 5102,
+                "payload": {
+                  "latex": "\\text{Line: } \\; x + y = 1 \\quad \\text{(meets circle at } A \\text{ and } B\\text{)}",
+                  "label": "Secant Line",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p1_2",
+                "gesture": "point_at",
+                "target_id": "eq_line",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2126,
+                "duration_ms": 3401
+              }
+            ]
+          },
+          {
+            "segment_id": "p1_seg4",
+            "narration_text": "A perpendicular line through the midpoint of chord AB meets the circle at C and D. Our goal is to find the area of quadrilateral ADBC, where AB and CD are the two diagonals.",
+            "audio_url": "/demo-audio/en_f99078dfce73735498f07193.wav",
+            "audio_duration_ms": 12011,
+            "operations": [
+              {
+                "op_id": "p1_op5",
+                "semantic_id": "p1_perpendicular_note",
+                "op_type": "reveal_text",
+                "start_offset_ms": 0,
+                "duration_ms": 5231,
+                "payload": {
+                  "text": "A perpendicular line through the midpoint M of chord AB meets the circle at C and D.",
+                  "tone": "normal"
+                }
+              },
+              {
+                "op_id": "p1_op6",
+                "semantic_id": "p1_goal_callout",
+                "op_type": "callout_note",
+                "start_offset_ms": 5424,
+                "duration_ms": 5812,
+                "payload": {
+                  "title": "Target Unknown",
+                  "text": "Find Area(ADBC). Notice the order of vertices: A \u2192 D \u2192 B \u2192 C means AB and CD are the two diagonals!",
+                  "tone": "red"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p1_3",
+                "gesture": "spotlight",
+                "target_id": "p1_goal_callout",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 6199,
+                "duration_ms": 5231
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_2",
+        "page_number": 2,
+        "title": "Step 2: Visualizing the Circle and Chord AB",
+        "stage_goal": "Sketch the circle centered at the origin and plot the chord x + y = 1.",
+        "segments": [
+          {
+            "segment_id": "p2_seg1",
+            "narration_text": "2. Visualizing Circle and Chord AB. First, we draw coordinate axes and sketch the circle centered at the origin O(0, 0) with radius 2.",
+            "audio_url": "/demo-audio/en_f2de54da58d934c869139cfe.wav",
+            "audio_duration_ms": 10944,
+            "operations": [
+              {
+                "op_id": "p2_op1",
+                "semantic_id": "p2_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2471,
+                "payload": {
+                  "text": "2. Visualizing Circle & Chord AB",
+                  "pageBadge": "Stage 2 of 7"
+                }
+              },
+              {
+                "op_id": "p2_op2",
+                "semantic_id": "p2_diagram_base",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2471,
+                "duration_ms": 7943,
+                "payload": {
+                  "diagram_id": "diag_p2",
+                  "primitive_ids": [
+                    "p2_axes",
+                    "p2_circle_O",
+                    "p2_point_O"
+                  ],
+                  "bounds": {
+                    "xMin": -3.2,
+                    "xMax": 3.2,
+                    "yMin": -2.8,
+                    "yMax": 2.8
+                  },
+                  "primitives": [
+                    {
+                      "semantic_id": "p2_axes",
+                      "kind": "axes",
+                      "params": {
+                        "step": 1
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_circle_O",
+                      "kind": "circle",
+                      "color": "primary",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_point_O",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 0,
+                        "y": 0,
+                        "label": "O(0,0)",
+                        "labelOffset": [
+                          -34,
+                          18
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_line_AB",
+                      "kind": "line",
+                      "color": "blue",
+                      "params": {
+                        "x1": -1.5,
+                        "y1": 2.5,
+                        "x2": 2.5,
+                        "y2": -1.5,
+                        "infinite": true,
+                        "dashed": true
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_chord_AB",
+                      "kind": "chord",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_point_A",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -10
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_point_B",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          12,
+                          12
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p2_1",
+                "gesture": "trace_path",
+                "target_id": "p2_circle_O",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 5119,
+                "duration_ms": 4589
+              }
+            ]
+          },
+          {
+            "segment_id": "p2_seg2",
+            "narration_text": "Now plot the line x plus y equals 1 passing through (0, 1) and (1, 0). It intersects the circle at points A and B, forming chord AB.",
+            "audio_url": "/demo-audio/en_afece1c8fd3c03d9d73f95e3.wav",
+            "audio_duration_ms": 10816,
+            "operations": [
+              {
+                "op_id": "p2_op3",
+                "semantic_id": "p2_diagram_chord",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 180,
+                "duration_ms": 9734,
+                "payload": {
+                  "diagram_id": "diag_p2",
+                  "primitive_ids": [
+                    "p2_line_AB",
+                    "p2_chord_AB",
+                    "p2_point_A",
+                    "p2_point_B"
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p2_2",
+                "gesture": "trace_path",
+                "target_id": "p2_chord_AB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2884,
+                "duration_ms": 3245
+              },
+              {
+                "cue_id": "cue_p2_3",
+                "gesture": "point_at",
+                "target_id": "p2_point_A",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 6309,
+                "duration_ms": 1983
+              },
+              {
+                "cue_id": "cue_p2_4",
+                "gesture": "point_at",
+                "target_id": "p2_point_B",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 8473,
+                "duration_ms": 1983
+              }
+            ]
+          },
+          {
+            "segment_id": "p2_seg3",
+            "narration_text": "Because the line x plus y equals 1 passes inside the circle, it creates a real chord AB.",
+            "audio_url": "/demo-audio/en_793cd149e88a8bf0ccb59c5c.wav",
+            "audio_duration_ms": 6592,
+            "operations": [
+              {
+                "op_id": "p2_op4",
+                "semantic_id": "p2_text_chord",
+                "op_type": "reveal_text",
+                "start_offset_ms": 157,
+                "duration_ms": 5964,
+                "payload": {
+                  "text": "Since the line x + y = 1 passes inside the circle (through (0,1) and (1,0)), it creates a real chord AB.",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p2_5",
+                "gesture": "trace_highlight",
+                "target_id": "p2_chord_AB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 1570,
+                "duration_ms": 3924
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_3",
+        "page_number": 3,
+        "title": "Step 3: Constructing the Perpendicular Through Midpoint M",
+        "stage_goal": "Locate midpoint M of chord AB and draw the perpendicular meeting the circle at C and D.",
+        "segments": [
+          {
+            "segment_id": "p3_seg1",
+            "narration_text": "3. Perpendicular Bisector of AB. Let us mark the midpoint M of chord AB, and draw a perpendicular line through M meeting the circle at C and D.",
+            "audio_url": "/demo-audio/en_710280c1dc340f559ac4573a.wav",
+            "audio_duration_ms": 10325,
+            "operations": [
+              {
+                "op_id": "p3_op1",
+                "semantic_id": "p3_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2165,
+                "payload": {
+                  "text": "3. Perpendicular Bisector of AB",
+                  "pageBadge": "Stage 3 of 7"
+                }
+              },
+              {
+                "op_id": "p3_op2",
+                "semantic_id": "p3_diagram_construct",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2165,
+                "duration_ms": 7827,
+                "payload": {
+                  "diagram_id": "diag_p3",
+                  "primitive_ids": [
+                    "p3_axes",
+                    "p3_circle",
+                    "p3_point_O",
+                    "p3_chord_AB",
+                    "p3_point_A",
+                    "p3_point_B",
+                    "p3_point_M",
+                    "p3_perp_CD",
+                    "p3_right_angle",
+                    "p3_point_C",
+                    "p3_point_D"
+                  ],
+                  "bounds": {
+                    "xMin": -3.2,
+                    "xMax": 3.2,
+                    "yMin": -2.8,
+                    "yMax": 2.8
+                  },
+                  "primitives": [
+                    {
+                      "semantic_id": "p3_axes",
+                      "kind": "axes",
+                      "params": {
+                        "step": 1
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_circle",
+                      "kind": "circle",
+                      "color": "primary",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_O",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 0,
+                        "y": 0,
+                        "label": "O",
+                        "labelOffset": [
+                          -18,
+                          16
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_chord_AB",
+                      "kind": "chord",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_A",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_B",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          12,
+                          12
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_M",
+                      "kind": "point",
+                      "color": "green",
+                      "params": {
+                        "x": 0.5,
+                        "y": 0.5,
+                        "label": "M",
+                        "labelOffset": [
+                          10,
+                          -10
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_perp_CD",
+                      "kind": "perpendicular",
+                      "color": "green",
+                      "params": {
+                        "x1": -1.4142135623730951,
+                        "y1": -1.4142135623730951,
+                        "x2": 1.4142135623730951,
+                        "y2": 1.4142135623730951
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_right_angle",
+                      "kind": "angle_marker",
+                      "color": "green",
+                      "params": {
+                        "vertex": [
+                          0.5,
+                          0.5
+                        ],
+                        "p1": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "p2": [
+                          1.4142135623730951,
+                          1.4142135623730951
+                        ],
+                        "rightAngle": true,
+                        "radiusPx": 14
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_C",
+                      "kind": "point",
+                      "color": "red",
+                      "params": {
+                        "x": 1.4142135623730951,
+                        "y": 1.4142135623730951,
+                        "label": "C",
+                        "labelOffset": [
+                          10,
+                          -10
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_D",
+                      "kind": "point",
+                      "color": "red",
+                      "params": {
+                        "x": -1.4142135623730951,
+                        "y": -1.4142135623730951,
+                        "label": "D",
+                        "labelOffset": [
+                          -18,
+                          16
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p3_1",
+                "gesture": "point_at",
+                "target_id": "p3_point_M",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 4996,
+                "duration_ms": 1998
+              },
+              {
+                "cue_id": "cue_p3_2",
+                "gesture": "trace_path",
+                "target_id": "p3_perp_CD",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 7161,
+                "duration_ms": 2831
+              }
+            ]
+          },
+          {
+            "segment_id": "p3_seg2",
+            "narration_text": "Connecting A, D, B, and C in order forms quadrilateral ADBC.",
+            "audio_url": "/demo-audio/en_6497d184c4a83f5da40569de.wav",
+            "audio_duration_ms": 4651,
+            "operations": [
+              {
+                "op_id": "p3_op3_text",
+                "semantic_id": "p3_quad_text",
+                "op_type": "reveal_text",
+                "start_offset_ms": 0,
+                "duration_ms": 2558,
+                "payload": {
+                  "text": "Connecting A, D, B, and C in order forms quadrilateral ADBC.",
+                  "tone": "red"
+                }
+              },
+              {
+                "op_id": "p3_op3",
+                "semantic_id": "p3_quad_outline",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 465,
+                "duration_ms": 3605,
+                "payload": {
+                  "diagram_id": "diag_p3",
+                  "primitive_ids": [
+                    "p3_quad_ADBC"
+                  ],
+                  "extraPrimitives": [
+                    {
+                      "semantic_id": "p3_quad_ADBC",
+                      "kind": "polygon",
+                      "color": "red",
+                      "fill": "rgba(185, 28, 28, 0.08)",
+                      "params": {
+                        "points": [
+                          [
+                            -0.8228756555322954,
+                            1.8228756555322954
+                          ],
+                          [
+                            -1.4142135623730951,
+                            -1.4142135623730951
+                          ],
+                          [
+                            1.8228756555322954,
+                            -0.8228756555322954
+                          ],
+                          [
+                            1.4142135623730951,
+                            1.4142135623730951
+                          ]
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p3_seg3",
+            "narration_text": "Look closely at the green line CD! It passes straight through the center O(0, 0). Why is this not a coincidence?",
+            "audio_url": "/demo-audio/en_fc2cfc5f50fb5ce2eedf5d02.wav",
+            "audio_duration_ms": 8064,
+            "operations": [
+              {
+                "op_id": "p3_op4",
+                "semantic_id": "p3_obs_note",
+                "op_type": "callout_note",
+                "start_offset_ms": 310,
+                "duration_ms": 6978,
+                "payload": {
+                  "title": "Look at the Diagram!",
+                  "text": "Green line CD passes straight through center O(0,0). Why is this not a coincidence?",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p3_3",
+                "gesture": "point_at",
+                "target_id": "p3_point_O",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2791,
+                "duration_ms": 4032
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_4",
+        "page_number": 4,
+        "title": "Step 4: The Key Geometric Insight",
+        "stage_goal": "Prove why CD passes through O and therefore has length equal to the diameter 2r = 4.",
+        "segments": [
+          {
+            "segment_id": "p4_seg1",
+            "narration_text": "4. Why does CD pass through center O? Join O to A and O to B, and drop perpendicular OM onto chord AB.",
+            "audio_url": "/demo-audio/en_6f080536e5829598a7d7c330.wav",
+            "audio_duration_ms": 8192,
+            "operations": [
+              {
+                "op_id": "p4_op1",
+                "semantic_id": "p4_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2124,
+                "payload": {
+                  "text": "4. Why Does CD Pass Through Center O?",
+                  "pageBadge": "Stage 4 of 7"
+                }
+              },
+              {
+                "op_id": "p4_op2",
+                "semantic_id": "p4_diagram_iso",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2124,
+                "duration_ms": 5765,
+                "payload": {
+                  "diagram_id": "diag_p4",
+                  "bounds": {
+                    "xMin": -2.6,
+                    "xMax": 2.6,
+                    "yMin": -2.4,
+                    "yMax": 2.4
+                  },
+                  "primitive_ids": [
+                    "p4_circle",
+                    "p4_chord_AB",
+                    "p4_rad_OA",
+                    "p4_rad_OB",
+                    "p4_seg_OM",
+                    "p4_pt_O",
+                    "p4_pt_A",
+                    "p4_pt_B",
+                    "p4_pt_M",
+                    "p4_ra"
+                  ],
+                  "primitives": [
+                    {
+                      "semantic_id": "p4_circle",
+                      "kind": "circle",
+                      "color": "primary",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_chord_AB",
+                      "kind": "chord",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_rad_OA",
+                      "kind": "segment",
+                      "color": "red",
+                      "params": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": -0.8228756555322954,
+                        "y2": 1.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_rad_OB",
+                      "kind": "segment",
+                      "color": "red",
+                      "params": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_seg_OM",
+                      "kind": "segment",
+                      "color": "green",
+                      "params": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 0.5,
+                        "y2": 0.5,
+                        "dashed": true
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_O",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 0,
+                        "y": 0,
+                        "label": "O",
+                        "labelOffset": [
+                          -16,
+                          14
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_A",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_B",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          10,
+                          12
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_M",
+                      "kind": "point",
+                      "color": "green",
+                      "params": {
+                        "x": 0.5,
+                        "y": 0.5,
+                        "label": "M",
+                        "labelOffset": [
+                          10,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_ra",
+                      "kind": "angle_marker",
+                      "color": "green",
+                      "params": {
+                        "vertex": [
+                          0.5,
+                          0.5
+                        ],
+                        "p1": [
+                          0,
+                          0
+                        ],
+                        "p2": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "rightAngle": true,
+                        "radiusPx": 12
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p4_seg2",
+            "narration_text": "Notice OA equals OB equals radius 2, so center O is equidistant from A and B.",
+            "audio_url": "/demo-audio/en_dc43404945200d54cbbe3990.wav",
+            "audio_duration_ms": 5995,
+            "operations": [
+              {
+                "op_id": "p4_op3",
+                "semantic_id": "p4_eq_equidistant",
+                "op_type": "render_equation",
+                "start_offset_ms": 125,
+                "duration_ms": 5246,
+                "payload": {
+                  "latex": "OA = OB = r = 2 \\;\\Rightarrow\\; O \\text{ equidistant from } A, B",
+                  "label": "Isosceles \u25b3OAB",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p4_1",
+                "gesture": "trace_highlight",
+                "target_id": "p4_rad_OA",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 375,
+                "duration_ms": 2248
+              },
+              {
+                "cue_id": "cue_p4_2",
+                "gesture": "trace_highlight",
+                "target_id": "p4_rad_OB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2748,
+                "duration_ms": 2248
+              }
+            ]
+          },
+          {
+            "segment_id": "p4_seg3",
+            "narration_text": "Any point equidistant from A and B lies on the perpendicular bisector of AB. So O lies on CD, which makes CD a full diameter of length 2r equals 4!",
+            "audio_url": "/demo-audio/en_9def65c1efb2cd3dcc231d74.wav",
+            "audio_duration_ms": 11328,
+            "operations": [
+              {
+                "op_id": "p4_op4",
+                "semantic_id": "p4_text_theorem",
+                "op_type": "reveal_text",
+                "start_offset_ms": 0,
+                "duration_ms": 4806,
+                "payload": {
+                  "text": "Any point equidistant from A and B must lie on the perpendicular bisector of AB.",
+                  "tone": "normal"
+                }
+              },
+              {
+                "op_id": "p4_op5",
+                "semantic_id": "eq_diameter_CD",
+                "op_type": "render_equation",
+                "start_offset_ms": 4977,
+                "duration_ms": 4119,
+                "payload": {
+                  "latex": "O \\in CD \\quad \\Rightarrow \\quad |CD| = 2r = 2(2) = 4",
+                  "label": "First Diagonal",
+                  "tone": "green"
+                }
+              },
+              {
+                "op_id": "p4_op6",
+                "semantic_id": "p4_circle_cd",
+                "op_type": "circle_value",
+                "start_offset_ms": 9097,
+                "duration_ms": 1888,
+                "payload": {
+                  "target_id": "eq_diameter_CD",
+                  "color": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p4_3",
+                "gesture": "point_at",
+                "target_id": "eq_diameter_CD",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 6522,
+                "duration_ms": 4119
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_5",
+        "page_number": 5,
+        "title": "Step 5: Computing the Length of Chord AB",
+        "stage_goal": "Find distance d = OM from the origin to x + y = 1, then use Pythagoras in \u25b3OMA.",
+        "segments": [
+          {
+            "segment_id": "p5_seg1",
+            "narration_text": "5. Finding Chord Length AB. Smart strategy: we do not need to solve for A and B! Instead, find the perpendicular distance d equals OM from center O to x plus y minus 1 equals 0.",
+            "audio_url": "/demo-audio/en_3bf2a269a70f365a7c27f95c.wav",
+            "audio_duration_ms": 14357,
+            "operations": [
+              {
+                "op_id": "p5_op1",
+                "semantic_id": "p5_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 3010,
+                "payload": {
+                  "text": "5. Finding Chord Length |AB| Without Solving for A & B",
+                  "pageBadge": "Stage 5 of 7"
+                }
+              },
+              {
+                "op_id": "p5_op2",
+                "semantic_id": "p5_tip",
+                "op_type": "callout_note",
+                "start_offset_ms": 3242,
+                "duration_ms": 10189,
+                "payload": {
+                  "title": "Smart Strategy",
+                  "text": "Avoid solving for A and B! Find distance d = OM from O(0,0) to x + y - 1 = 0 instead.",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p5_seg2",
+            "narration_text": "Using the point-to-line distance formula from (0, 0), d equals OM equals 1 divided by root 2.",
+            "audio_url": "/demo-audio/en_f99449ffd3728ebc0b96bf70.wav",
+            "audio_duration_ms": 7637,
+            "operations": [
+              {
+                "op_id": "p5_op3",
+                "semantic_id": "eq_distance_OM",
+                "op_type": "render_equation",
+                "start_offset_ms": 170,
+                "duration_ms": 6788,
+                "payload": {
+                  "latex": "d = OM = \\frac{|0 + 0 - 1|}{\\sqrt{1^2 + 1^2}} = \\frac{1}{\\sqrt{2}}",
+                  "label": "Center-to-Chord Distance",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p5_1",
+                "gesture": "point_at",
+                "target_id": "eq_distance_OM",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3055,
+                "duration_ms": 4073
+              }
+            ]
+          },
+          {
+            "segment_id": "p5_seg3",
+            "narration_text": "Now apply Pythagoras in right triangle OMA: half-chord AM equals root of r squared minus d squared, which is root of 4 minus one-half, giving root of 7 over 2.",
+            "audio_url": "/demo-audio/en_f66b62a8e342396a2828e3ec.wav",
+            "audio_duration_ms": 12053,
+            "operations": [
+              {
+                "op_id": "p5_op4",
+                "semantic_id": "eq_pythagoras_AM",
+                "op_type": "render_equation",
+                "start_offset_ms": 208,
+                "duration_ms": 9351,
+                "payload": {
+                  "latex": "AM = \\sqrt{r^2 - d^2} = \\sqrt{2^2 - \\left(\\frac{1}{\\sqrt{2}}\\right)^2} = \\sqrt{4 - \\frac{1}{2}} = \\sqrt{\\frac{7}{2}}",
+                  "label": "Pythagoras in \u25b3OMA",
+                  "tone": "normal"
+                }
+              },
+              {
+                "op_id": "p5_op6",
+                "semantic_id": "p5_arrow_link",
+                "op_type": "connect_arrow",
+                "start_offset_ms": 7066,
+                "duration_ms": 3741,
+                "payload": {
+                  "from_id": "eq_distance_OM",
+                  "to_id": "eq_pythagoras_AM",
+                  "color": "blue",
+                  "label": "Substitute d"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p5_seg4",
+            "narration_text": "Doubling AM gives the full chord length: AB equals 2 times AM, which simplifies to root 14.",
+            "audio_url": "/demo-audio/en_179e6fcdc88c702f26901837.wav",
+            "audio_duration_ms": 7147,
+            "operations": [
+              {
+                "op_id": "p5_op5",
+                "semantic_id": "eq_chord_AB",
+                "op_type": "render_equation",
+                "start_offset_ms": 149,
+                "duration_ms": 5062,
+                "payload": {
+                  "latex": "|AB| = 2 \\cdot AM = 2\\sqrt{\\frac{7}{2}} = \\sqrt{4 \\cdot \\frac{7}{2}} = \\sqrt{14}",
+                  "label": "Second Diagonal",
+                  "tone": "green"
+                }
+              },
+              {
+                "op_id": "p5_op7",
+                "semantic_id": "p5_hl_ab",
+                "op_type": "highlight_equation",
+                "start_offset_ms": 5211,
+                "duration_ms": 1638,
+                "payload": {
+                  "target_id": "eq_chord_AB",
+                  "color": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p5_2",
+                "gesture": "point_at",
+                "target_id": "eq_chord_AB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2680,
+                "duration_ms": 4020
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_6",
+        "page_number": 6,
+        "title": "Step 6: Computing the Area of Quadrilateral ADBC",
+        "stage_goal": "Use perpendicular diagonals AB and CD to calculate Area(ADBC) = 2\u221a14.",
+        "segments": [
+          {
+            "segment_id": "p6_seg1",
+            "narration_text": "6. Area of Quadrilateral ADBC. Notice diagonals AB and CD meet at 90 degrees, splitting ADBC into two triangles sharing base AB: triangle ACB and triangle ADB.",
+            "audio_url": "/demo-audio/en_b5fa586f475accdfdc622db6.wav",
+            "audio_duration_ms": 13611,
+            "operations": [
+              {
+                "op_id": "p6_op1",
+                "semantic_id": "p6_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2722,
+                "payload": {
+                  "text": "6. Area of Quadrilateral ADBC",
+                  "pageBadge": "Stage 6 of 7"
+                }
+              },
+              {
+                "op_id": "p6_op2",
+                "semantic_id": "p6_diagram_area",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2722,
+                "duration_ms": 9981,
+                "payload": {
+                  "diagram_id": "diag_p6",
+                  "bounds": {
+                    "xMin": -2.5,
+                    "xMax": 2.5,
+                    "yMin": -2.3,
+                    "yMax": 2.3
+                  },
+                  "primitive_ids": [
+                    "p6_circle",
+                    "p6_tri_top",
+                    "p6_tri_bot",
+                    "p6_diag_AB",
+                    "p6_diag_CD",
+                    "p6_ra",
+                    "p6_dist_AB",
+                    "p6_pt_A",
+                    "p6_pt_D",
+                    "p6_pt_B",
+                    "p6_pt_C"
+                  ],
+                  "primitives": [
+                    {
+                      "semantic_id": "p6_circle",
+                      "kind": "circle",
+                      "color": "muted",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_tri_top",
+                      "kind": "triangle",
+                      "color": "blue",
+                      "fill": "rgba(29, 78, 216, 0.10)",
+                      "params": {
+                        "points": [
+                          [
+                            -0.8228756555322954,
+                            1.8228756555322954
+                          ],
+                          [
+                            1.8228756555322954,
+                            -0.8228756555322954
+                          ],
+                          [
+                            1.4142135623730951,
+                            1.4142135623730951
+                          ]
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_tri_bot",
+                      "kind": "triangle",
+                      "color": "green",
+                      "fill": "rgba(21, 128, 61, 0.10)",
+                      "params": {
+                        "points": [
+                          [
+                            -0.8228756555322954,
+                            1.8228756555322954
+                          ],
+                          [
+                            1.8228756555322954,
+                            -0.8228756555322954
+                          ],
+                          [
+                            -1.4142135623730951,
+                            -1.4142135623730951
+                          ]
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_diag_AB",
+                      "kind": "segment",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_diag_CD",
+                      "kind": "segment",
+                      "color": "green",
+                      "params": {
+                        "x1": -1.4142135623730951,
+                        "y1": -1.4142135623730951,
+                        "x2": 1.4142135623730951,
+                        "y2": 1.4142135623730951
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_ra",
+                      "kind": "angle_marker",
+                      "color": "red",
+                      "params": {
+                        "vertex": [
+                          0.5,
+                          0.5
+                        ],
+                        "p1": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "p2": [
+                          1.4142135623730951,
+                          1.4142135623730951
+                        ],
+                        "rightAngle": true,
+                        "radiusPx": 13
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_dist_AB",
+                      "kind": "distance_marker",
+                      "color": "blue",
+                      "params": {
+                        "p1": [
+                          -0.8228756555322954,
+                          1.8228756555322954
+                        ],
+                        "p2": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "label": "|AB| = \u221a14",
+                        "offsetPx": 26
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_A",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_D",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": -1.4142135623730951,
+                        "y": -1.4142135623730951,
+                        "label": "D",
+                        "labelOffset": [
+                          -18,
+                          16
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_B",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          12,
+                          12
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_C",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 1.4142135623730951,
+                        "y": 1.4142135623730951,
+                        "label": "C",
+                        "labelOffset": [
+                          10,
+                          -10
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p6_1",
+                "gesture": "spotlight",
+                "target_id": "p6_tri_top",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 8167,
+                "duration_ms": 4764
+              }
+            ]
+          },
+          {
+            "segment_id": "p6_seg2",
+            "narration_text": "Adding the areas of triangle ACB and triangle ADB gives one-half times AB times CM plus one-half times AB times MD.",
+            "audio_url": "/demo-audio/en_730ad1aff2e6a24e556d2508.wav",
+            "audio_duration_ms": 10325,
+            "operations": [
+              {
+                "op_id": "p6_op3",
+                "semantic_id": "eq_area_split",
+                "op_type": "render_equation",
+                "start_offset_ms": 215,
+                "duration_ms": 9465,
+                "payload": {
+                  "latex": "\\text{Area}(ADBC) = \\text{Area}(\\triangle ACB) + \\text{Area}(\\triangle ADB) = \\tfrac{1}{2}|AB|\\cdot CM + \\tfrac{1}{2}|AB|\\cdot MD",
+                  "label": "Triangle Decomposition",
+                  "tone": "normal"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p6_seg3",
+            "narration_text": "Factoring out one-half AB gives one-half times AB times CD. Substituting root 14 and 4 gives our final answer: Area of ADBC equals 2 root 14 square units!",
+            "audio_url": "/demo-audio/en_dc287c60c846d0b84ebfa708.wav",
+            "audio_duration_ms": 12608,
+            "operations": [
+              {
+                "op_id": "p6_op4",
+                "semantic_id": "eq_area_diag",
+                "op_type": "render_equation",
+                "start_offset_ms": 0,
+                "duration_ms": 5694,
+                "payload": {
+                  "latex": "\\text{Area}(ADBC) = \\frac{1}{2} \\cdot |AB| \\cdot |CD| = \\frac{1}{2} \\cdot \\sqrt{14} \\cdot 4",
+                  "label": "Perpendicular Diagonals Formula",
+                  "tone": "blue"
+                }
+              },
+              {
+                "op_id": "p6_op5",
+                "semantic_id": "box_final_answer",
+                "op_type": "box_result",
+                "start_offset_ms": 6101,
+                "duration_ms": 5897,
+                "payload": {
+                  "latex": "\\text{Area}(ADBC) = 2\\sqrt{14} \\text{ sq. units}",
+                  "caption": "Final Answer (\u2248 7.483 sq. units)"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p6_2",
+                "gesture": "point_at",
+                "target_id": "box_final_answer",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 7727,
+                "duration_ms": 4474
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_7",
+        "page_number": 7,
+        "title": "Step 7: Verification & Key Takeaway",
+        "stage_goal": "Sanity-check the coordinates explicitly and summarize the core geometric shortcut.",
+        "segments": [
+          {
+            "segment_id": "p7_seg1",
+            "narration_text": "7. Verification and Summary. Solving x plus y equals 1 with its perpendicular y equals x gives midpoint M at one-half comma one-half, and C and D at plus or minus root 2 comma root 2, confirming diameter CD equals 4.",
+            "audio_url": "/demo-audio/en_1c5b8581593065018ecc793b.wav",
+            "audio_duration_ms": 17109,
+            "operations": [
+              {
+                "op_id": "p7_op1",
+                "semantic_id": "p7_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 3587,
+                "payload": {
+                  "text": "7. Verification & Summary",
+                  "pageBadge": "Stage 7 of 7"
+                }
+              },
+              {
+                "op_id": "p7_op2",
+                "semantic_id": "eq_verify_coords",
+                "op_type": "render_equation",
+                "start_offset_ms": 3863,
+                "duration_ms": 12418,
+                "payload": {
+                  "latex": "M\\left(\\tfrac{1}{2},\\tfrac{1}{2}\\right),\\; C(\\sqrt{2},\\sqrt{2}),\\; D(-\\sqrt{2},-\\sqrt{2}) \\;\\Rightarrow\\; |CD| = 4",
+                  "label": "Coordinate Check",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p7_seg2",
+            "narration_text": "Solving x squared plus (1 minus x) squared equals 4 confirms chord AB equals root 14, and area equals one-half times 4 times root 14 equals 2 root 14.",
+            "audio_url": "/demo-audio/en_80f700a7573b1b06390d0b94.wav",
+            "audio_duration_ms": 12544,
+            "operations": [
+              {
+                "op_id": "p7_op3",
+                "semantic_id": "eq_verify_ab",
+                "op_type": "render_equation",
+                "start_offset_ms": 251,
+                "duration_ms": 11290,
+                "payload": {
+                  "latex": "x^2 + (1-x)^2 = 4 \\;\\Rightarrow\\; |AB| = \\sqrt{14} \\;\\Rightarrow\\; \\text{Area} = \\tfrac{1}{2}(4)(\\sqrt{14}) = 2\\sqrt{14} \\;\\checkmark",
+                  "label": "Algebraic Confirmation",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p7_seg3",
+            "narration_text": "Teacher takeaway: whenever a problem mentions the perpendicular bisector of a chord of a circle, remember it passes through the center and forms a diameter!",
+            "audio_url": "/demo-audio/en_96c497dd98e64c67d8182be6.wav",
+            "audio_duration_ms": 9515,
+            "operations": [
+              {
+                "op_id": "p7_op4",
+                "semantic_id": "p7_takeaway",
+                "op_type": "callout_note",
+                "start_offset_ms": 183,
+                "duration_ms": 8600,
+                "payload": {
+                  "title": "Teacher Takeaway",
+                  "text": "Whenever a problem mentions the perpendicular bisector of a chord of a circle, remember it passes through the center and forms a diameter!",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p7_1",
+                "gesture": "point_at",
+                "target_id": "p7_takeaway",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2196,
+                "duration_ms": 6587
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total_duration_ms": 232870
+  },
+  "hinglish": {
+    "notebook_id": "nb_27b57862e509",
+    "schema_version": "1.0",
+    "language": "hinglish",
+    "question": "Let the line x + y = 1 meet the circle x\u00b2 + y\u00b2 = 4 at points A and B. If the line perpendicular to AB and passing through the midpoint of chord AB intersects the circle at C and D, then find the area of quadrilateral ADBC.",
+    "givens": [
+      "Circle equation: x\u00b2 + y\u00b2 = 4 (center O(0, 0), radius r = 2)",
+      "Line equation: x + y = 1 meets the circle at A and B",
+      "Line perpendicular to AB through midpoint M of AB meets circle at C and D"
+    ],
+    "unknowns": [
+      "Area of quadrilateral ADBC"
+    ],
+    "final_answer": "2\u221a14 sq. units",
+    "verification_steps": [
+      "Midpoint M(1/2, 1/2) satisfies both x + y = 1 and perpendicular y = x.",
+      "Perpendicular bisector y = x passes through center O(0, 0), confirming |CD| = 2r = 4.",
+      "Distance d = OM = 1/\u221a2 gives |AM| = \u221a(4 - 1/2) = \u221a(7/2) and |AB| = \u221a14.",
+      "Area(ADBC) = 1/2 \u00b7 |AB| \u00b7 |CD| = 1/2 \u00b7 \u221a14 \u00b7 4 = 2\u221a14."
+    ],
+    "pages": [
+      {
+        "page_id": "page_1",
+        "page_number": 1,
+        "title": "Step 1: Understanding What the Question Asks",
+        "stage_goal": "Identify the given curves, points of intersection, and the target area.",
+        "segments": [
+          {
+            "segment_id": "p1_seg1",
+            "narration_text": "1. Question ko samajhna. Seedha formula lagane se pehle, aaiye dekhte hain ki question mein kya-kya geometric information di gayi hai.",
+            "audio_url": "/demo-audio/hinglish_401be6d29494699d0f7cc688.wav",
+            "audio_duration_ms": 10432,
+            "operations": [
+              {
+                "op_id": "p1_op1",
+                "semantic_id": "p1_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 3043,
+                "payload": {
+                  "text": "1. Understanding the Question",
+                  "pageBadge": "Stage 1 of 7"
+                }
+              },
+              {
+                "op_id": "p1_op2",
+                "semantic_id": "p1_intro",
+                "op_type": "reveal_text",
+                "start_offset_ms": 3260,
+                "duration_ms": 6520,
+                "payload": {
+                  "text": "Before jumping into formulas, let us unpack every piece of geometric information given to us:",
+                  "tone": "normal"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p1_seg2",
+            "narration_text": "Sabse pehle hamein diya hai circle x squared plus y squared equals 4, jiska center O(0, 0) par hai aur radius r equals 2 hai.",
+            "audio_url": "/demo-audio/hinglish_7c9f274cba774597b1a1603c.wav",
+            "audio_duration_ms": 10944,
+            "operations": [
+              {
+                "op_id": "p1_op3",
+                "semantic_id": "eq_circle",
+                "op_type": "render_equation",
+                "start_offset_ms": 219,
+                "duration_ms": 7880,
+                "payload": {
+                  "latex": "\\text{Circle: } \\; x^2 + y^2 = 4 \\quad \\Rightarrow \\quad O = (0,0),\\; r = 2",
+                  "label": "Given Circle",
+                  "tone": "blue"
+                }
+              },
+              {
+                "op_id": "p1_op3_ul",
+                "semantic_id": "p1_hl_circle",
+                "op_type": "underline_expression",
+                "start_offset_ms": 8099,
+                "duration_ms": 2189,
+                "payload": {
+                  "target_id": "eq_circle",
+                  "color": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p1_1",
+                "gesture": "point_at",
+                "target_id": "eq_circle",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3940,
+                "duration_ms": 6129
+              }
+            ]
+          },
+          {
+            "segment_id": "p1_seg3",
+            "narration_text": "Doosri cheez, ek straight line x plus y equals 1 is circle ko do points A aur B par cut karti hai.",
+            "audio_url": "/demo-audio/hinglish_ee0daf24144dc810b1988ec4.wav",
+            "audio_duration_ms": 7637,
+            "operations": [
+              {
+                "op_id": "p1_op4",
+                "semantic_id": "eq_line",
+                "op_type": "render_equation",
+                "start_offset_ms": 182,
+                "duration_ms": 6546,
+                "payload": {
+                  "latex": "\\text{Line: } \\; x + y = 1 \\quad \\text{(meets circle at } A \\text{ and } B\\text{)}",
+                  "label": "Secant Line",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p1_2",
+                "gesture": "point_at",
+                "target_id": "eq_line",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2728,
+                "duration_ms": 4364
+              }
+            ]
+          },
+          {
+            "segment_id": "p1_seg4",
+            "narration_text": "Chord AB ke midpoint M se ek perpendicular line circle ko C aur D par milti hai. Hamein quadrilateral ADBC ka area nikalna hai, jahan AB aur CD iske do diagonals hain.",
+            "audio_url": "/demo-audio/hinglish_1ff73325ab1f4276a52889ed.wav",
+            "audio_duration_ms": 13824,
+            "operations": [
+              {
+                "op_id": "p1_op5",
+                "semantic_id": "p1_perpendicular_note",
+                "op_type": "reveal_text",
+                "start_offset_ms": 0,
+                "duration_ms": 6020,
+                "payload": {
+                  "text": "A perpendicular line through the midpoint M of chord AB meets the circle at C and D.",
+                  "tone": "normal"
+                }
+              },
+              {
+                "op_id": "p1_op6",
+                "semantic_id": "p1_goal_callout",
+                "op_type": "callout_note",
+                "start_offset_ms": 6243,
+                "duration_ms": 6689,
+                "payload": {
+                  "title": "Target Unknown",
+                  "text": "Find Area(ADBC). Notice the order of vertices: A \u2192 D \u2192 B \u2192 C means AB and CD are the two diagonals!",
+                  "tone": "red"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p1_3",
+                "gesture": "spotlight",
+                "target_id": "p1_goal_callout",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 7135,
+                "duration_ms": 6020
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_2",
+        "page_number": 2,
+        "title": "Step 2: Visualizing the Circle and Chord AB",
+        "stage_goal": "Sketch the circle centered at the origin and plot the chord x + y = 1.",
+        "segments": [
+          {
+            "segment_id": "p2_seg1",
+            "narration_text": "2. Circle aur Chord AB ko visualize karna. Pehle coordinate axes par origin O(0, 0) ke around radius 2 ka circle draw karte hain.",
+            "audio_url": "/demo-audio/hinglish_ff3cfe0919d4e6bef5888eae.wav",
+            "audio_duration_ms": 11712,
+            "operations": [
+              {
+                "op_id": "p2_op1",
+                "semantic_id": "p2_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2645,
+                "payload": {
+                  "text": "2. Visualizing Circle & Chord AB",
+                  "pageBadge": "Stage 2 of 7"
+                }
+              },
+              {
+                "op_id": "p2_op2",
+                "semantic_id": "p2_diagram_base",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2645,
+                "duration_ms": 8501,
+                "payload": {
+                  "diagram_id": "diag_p2",
+                  "primitive_ids": [
+                    "p2_axes",
+                    "p2_circle_O",
+                    "p2_point_O"
+                  ],
+                  "bounds": {
+                    "xMin": -3.2,
+                    "xMax": 3.2,
+                    "yMin": -2.8,
+                    "yMax": 2.8
+                  },
+                  "primitives": [
+                    {
+                      "semantic_id": "p2_axes",
+                      "kind": "axes",
+                      "params": {
+                        "step": 1
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_circle_O",
+                      "kind": "circle",
+                      "color": "primary",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_point_O",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 0,
+                        "y": 0,
+                        "label": "O(0,0)",
+                        "labelOffset": [
+                          -34,
+                          18
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_line_AB",
+                      "kind": "line",
+                      "color": "blue",
+                      "params": {
+                        "x1": -1.5,
+                        "y1": 2.5,
+                        "x2": 2.5,
+                        "y2": -1.5,
+                        "infinite": true,
+                        "dashed": true
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_chord_AB",
+                      "kind": "chord",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_point_A",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -10
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p2_point_B",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          12,
+                          12
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p2_1",
+                "gesture": "trace_path",
+                "target_id": "p2_circle_O",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 5478,
+                "duration_ms": 4911
+              }
+            ]
+          },
+          {
+            "segment_id": "p2_seg2",
+            "narration_text": "Ab line x plus y equals 1 plot karte hain jo (0, 1) aur (1, 0) se guzarti hai. Yeh circle ko points A aur B par kaat-kar chord AB banati hai.",
+            "audio_url": "/demo-audio/hinglish_f4162fe1b334dd264e0996a1.wav",
+            "audio_duration_ms": 12800,
+            "operations": [
+              {
+                "op_id": "p2_op3",
+                "semantic_id": "p2_diagram_chord",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 213,
+                "duration_ms": 11520,
+                "payload": {
+                  "diagram_id": "diag_p2",
+                  "primitive_ids": [
+                    "p2_line_AB",
+                    "p2_chord_AB",
+                    "p2_point_A",
+                    "p2_point_B"
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p2_2",
+                "gesture": "trace_path",
+                "target_id": "p2_chord_AB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3413,
+                "duration_ms": 3840
+              },
+              {
+                "cue_id": "cue_p2_3",
+                "gesture": "point_at",
+                "target_id": "p2_point_A",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 7467,
+                "duration_ms": 2347
+              },
+              {
+                "cue_id": "cue_p2_4",
+                "gesture": "point_at",
+                "target_id": "p2_point_B",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 10027,
+                "duration_ms": 2347
+              }
+            ]
+          },
+          {
+            "segment_id": "p2_seg3",
+            "narration_text": "Kyunki line x plus y equals 1 circle ke andar se guzarti hai, yeh ek real chord AB banati hai.",
+            "audio_url": "/demo-audio/hinglish_aefe5455e6fc11419e7444d6.wav",
+            "audio_duration_ms": 8171,
+            "operations": [
+              {
+                "op_id": "p2_op4",
+                "semantic_id": "p2_text_chord",
+                "op_type": "reveal_text",
+                "start_offset_ms": 195,
+                "duration_ms": 7393,
+                "payload": {
+                  "text": "Since the line x + y = 1 passes inside the circle (through (0,1) and (1,0)), it creates a real chord AB.",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p2_5",
+                "gesture": "trace_highlight",
+                "target_id": "p2_chord_AB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 1945,
+                "duration_ms": 4864
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_3",
+        "page_number": 3,
+        "title": "Step 3: Constructing the Perpendicular Through Midpoint M",
+        "stage_goal": "Locate midpoint M of chord AB and draw the perpendicular meeting the circle at C and D.",
+        "segments": [
+          {
+            "segment_id": "p3_seg1",
+            "narration_text": "3. AB ka Perpendicular Bisector. Ab chord AB ka midpoint M mark karte hain, aur M se AB ke perpendicular line draw karte hain jo circle ko C aur D par milti hai.",
+            "audio_url": "/demo-audio/hinglish_5796b9ea550a862a7a649037.wav",
+            "audio_duration_ms": 13461,
+            "operations": [
+              {
+                "op_id": "p3_op1",
+                "semantic_id": "p3_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2822,
+                "payload": {
+                  "text": "3. Perpendicular Bisector of AB",
+                  "pageBadge": "Stage 3 of 7"
+                }
+              },
+              {
+                "op_id": "p3_op2",
+                "semantic_id": "p3_diagram_construct",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2822,
+                "duration_ms": 10204,
+                "payload": {
+                  "diagram_id": "diag_p3",
+                  "primitive_ids": [
+                    "p3_axes",
+                    "p3_circle",
+                    "p3_point_O",
+                    "p3_chord_AB",
+                    "p3_point_A",
+                    "p3_point_B",
+                    "p3_point_M",
+                    "p3_perp_CD",
+                    "p3_right_angle",
+                    "p3_point_C",
+                    "p3_point_D"
+                  ],
+                  "bounds": {
+                    "xMin": -3.2,
+                    "xMax": 3.2,
+                    "yMin": -2.8,
+                    "yMax": 2.8
+                  },
+                  "primitives": [
+                    {
+                      "semantic_id": "p3_axes",
+                      "kind": "axes",
+                      "params": {
+                        "step": 1
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_circle",
+                      "kind": "circle",
+                      "color": "primary",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_O",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 0,
+                        "y": 0,
+                        "label": "O",
+                        "labelOffset": [
+                          -18,
+                          16
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_chord_AB",
+                      "kind": "chord",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_A",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_B",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          12,
+                          12
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_M",
+                      "kind": "point",
+                      "color": "green",
+                      "params": {
+                        "x": 0.5,
+                        "y": 0.5,
+                        "label": "M",
+                        "labelOffset": [
+                          10,
+                          -10
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_perp_CD",
+                      "kind": "perpendicular",
+                      "color": "green",
+                      "params": {
+                        "x1": -1.4142135623730951,
+                        "y1": -1.4142135623730951,
+                        "x2": 1.4142135623730951,
+                        "y2": 1.4142135623730951
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_right_angle",
+                      "kind": "angle_marker",
+                      "color": "green",
+                      "params": {
+                        "vertex": [
+                          0.5,
+                          0.5
+                        ],
+                        "p1": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "p2": [
+                          1.4142135623730951,
+                          1.4142135623730951
+                        ],
+                        "rightAngle": true,
+                        "radiusPx": 14
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_C",
+                      "kind": "point",
+                      "color": "red",
+                      "params": {
+                        "x": 1.4142135623730951,
+                        "y": 1.4142135623730951,
+                        "label": "C",
+                        "labelOffset": [
+                          10,
+                          -10
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p3_point_D",
+                      "kind": "point",
+                      "color": "red",
+                      "params": {
+                        "x": -1.4142135623730951,
+                        "y": -1.4142135623730951,
+                        "label": "D",
+                        "labelOffset": [
+                          -18,
+                          16
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p3_1",
+                "gesture": "point_at",
+                "target_id": "p3_point_M",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 6513,
+                "duration_ms": 2605
+              },
+              {
+                "cue_id": "cue_p3_2",
+                "gesture": "trace_path",
+                "target_id": "p3_perp_CD",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 9336,
+                "duration_ms": 3691
+              }
+            ]
+          },
+          {
+            "segment_id": "p3_seg2",
+            "narration_text": "Points A, D, B aur C ko order mein jodne par quadrilateral ADBC banta hai.",
+            "audio_url": "/demo-audio/hinglish_8f8c93045b3f10ad4555b414.wav",
+            "audio_duration_ms": 6123,
+            "operations": [
+              {
+                "op_id": "p3_op3_text",
+                "semantic_id": "p3_quad_text",
+                "op_type": "reveal_text",
+                "start_offset_ms": 0,
+                "duration_ms": 3368,
+                "payload": {
+                  "text": "Connecting A, D, B, and C in order forms quadrilateral ADBC.",
+                  "tone": "red"
+                }
+              },
+              {
+                "op_id": "p3_op3",
+                "semantic_id": "p3_quad_outline",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 612,
+                "duration_ms": 4745,
+                "payload": {
+                  "diagram_id": "diag_p3",
+                  "primitive_ids": [
+                    "p3_quad_ADBC"
+                  ],
+                  "extraPrimitives": [
+                    {
+                      "semantic_id": "p3_quad_ADBC",
+                      "kind": "polygon",
+                      "color": "red",
+                      "fill": "rgba(185, 28, 28, 0.08)",
+                      "params": {
+                        "points": [
+                          [
+                            -0.8228756555322954,
+                            1.8228756555322954
+                          ],
+                          [
+                            -1.4142135623730951,
+                            -1.4142135623730951
+                          ],
+                          [
+                            1.8228756555322954,
+                            -0.8228756555322954
+                          ],
+                          [
+                            1.4142135623730951,
+                            1.4142135623730951
+                          ]
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p3_seg3",
+            "narration_text": "Green line CD ko dhyan se dekho! Yeh seedha center O(0, 0) se pass ho rahi hai. Aisa hamesha kyun hota hai?",
+            "audio_url": "/demo-audio/hinglish_116eff04125342f1dfe2b7e1.wav",
+            "audio_duration_ms": 9515,
+            "operations": [
+              {
+                "op_id": "p3_op4",
+                "semantic_id": "p3_obs_note",
+                "op_type": "callout_note",
+                "start_offset_ms": 366,
+                "duration_ms": 8234,
+                "payload": {
+                  "title": "Look at the Diagram!",
+                  "text": "Green line CD passes straight through center O(0,0). Why is this not a coincidence?",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p3_3",
+                "gesture": "point_at",
+                "target_id": "p3_point_O",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3294,
+                "duration_ms": 4758
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_4",
+        "page_number": 4,
+        "title": "Step 4: The Key Geometric Insight",
+        "stage_goal": "Prove why CD passes through O and therefore has length equal to the diameter 2r = 4.",
+        "segments": [
+          {
+            "segment_id": "p4_seg1",
+            "narration_text": "4. CD center O se kyun guzarti hai? Center O ko A aur B se join karo, aur chord AB par perpendicular OM daalo.",
+            "audio_url": "/demo-audio/hinglish_79f44562064f8e78ffba4857.wav",
+            "audio_duration_ms": 9707,
+            "operations": [
+              {
+                "op_id": "p4_op1",
+                "semantic_id": "p4_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2517,
+                "payload": {
+                  "text": "4. Why Does CD Pass Through Center O?",
+                  "pageBadge": "Stage 4 of 7"
+                }
+              },
+              {
+                "op_id": "p4_op2",
+                "semantic_id": "p4_diagram_iso",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2517,
+                "duration_ms": 6831,
+                "payload": {
+                  "diagram_id": "diag_p4",
+                  "bounds": {
+                    "xMin": -2.6,
+                    "xMax": 2.6,
+                    "yMin": -2.4,
+                    "yMax": 2.4
+                  },
+                  "primitive_ids": [
+                    "p4_circle",
+                    "p4_chord_AB",
+                    "p4_rad_OA",
+                    "p4_rad_OB",
+                    "p4_seg_OM",
+                    "p4_pt_O",
+                    "p4_pt_A",
+                    "p4_pt_B",
+                    "p4_pt_M",
+                    "p4_ra"
+                  ],
+                  "primitives": [
+                    {
+                      "semantic_id": "p4_circle",
+                      "kind": "circle",
+                      "color": "primary",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_chord_AB",
+                      "kind": "chord",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_rad_OA",
+                      "kind": "segment",
+                      "color": "red",
+                      "params": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": -0.8228756555322954,
+                        "y2": 1.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_rad_OB",
+                      "kind": "segment",
+                      "color": "red",
+                      "params": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_seg_OM",
+                      "kind": "segment",
+                      "color": "green",
+                      "params": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 0.5,
+                        "y2": 0.5,
+                        "dashed": true
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_O",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 0,
+                        "y": 0,
+                        "label": "O",
+                        "labelOffset": [
+                          -16,
+                          14
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_A",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_B",
+                      "kind": "point",
+                      "color": "blue",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          10,
+                          12
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_pt_M",
+                      "kind": "point",
+                      "color": "green",
+                      "params": {
+                        "x": 0.5,
+                        "y": 0.5,
+                        "label": "M",
+                        "labelOffset": [
+                          10,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p4_ra",
+                      "kind": "angle_marker",
+                      "color": "green",
+                      "params": {
+                        "vertex": [
+                          0.5,
+                          0.5
+                        ],
+                        "p1": [
+                          0,
+                          0
+                        ],
+                        "p2": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "rightAngle": true,
+                        "radiusPx": 12
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p4_seg2",
+            "narration_text": "Dekho OA aur OB dono radius 2 ke barabar hain, matlab center O, A aur B se equal distance par hai.",
+            "audio_url": "/demo-audio/hinglish_e71d01e72b3db756844b308b.wav",
+            "audio_duration_ms": 8000,
+            "operations": [
+              {
+                "op_id": "p4_op3",
+                "semantic_id": "p4_eq_equidistant",
+                "op_type": "render_equation",
+                "start_offset_ms": 167,
+                "duration_ms": 7000,
+                "payload": {
+                  "latex": "OA = OB = r = 2 \\;\\Rightarrow\\; O \\text{ equidistant from } A, B",
+                  "label": "Isosceles \u25b3OAB",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p4_1",
+                "gesture": "trace_highlight",
+                "target_id": "p4_rad_OA",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 500,
+                "duration_ms": 3000
+              },
+              {
+                "cue_id": "cue_p4_2",
+                "gesture": "trace_highlight",
+                "target_id": "p4_rad_OB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3667,
+                "duration_ms": 3000
+              }
+            ]
+          },
+          {
+            "segment_id": "p4_seg3",
+            "narration_text": "Jo bhi point A aur B se equal distance par ho, woh perpendicular bisector par hota hai. Isliye O line CD par hai, aur CD ek diameter hai jiski length 2r equals 4 hai!",
+            "audio_url": "/demo-audio/hinglish_52ab55bc9bf52e6a1beecce3.wav",
+            "audio_duration_ms": 13952,
+            "operations": [
+              {
+                "op_id": "p4_op4",
+                "semantic_id": "p4_text_theorem",
+                "op_type": "reveal_text",
+                "start_offset_ms": 0,
+                "duration_ms": 5919,
+                "payload": {
+                  "text": "Any point equidistant from A and B must lie on the perpendicular bisector of AB.",
+                  "tone": "normal"
+                }
+              },
+              {
+                "op_id": "p4_op5",
+                "semantic_id": "eq_diameter_CD",
+                "op_type": "render_equation",
+                "start_offset_ms": 6130,
+                "duration_ms": 5073,
+                "payload": {
+                  "latex": "O \\in CD \\quad \\Rightarrow \\quad |CD| = 2r = 2(2) = 4",
+                  "label": "First Diagonal",
+                  "tone": "green"
+                }
+              },
+              {
+                "op_id": "p4_op6",
+                "semantic_id": "p4_circle_cd",
+                "op_type": "circle_value",
+                "start_offset_ms": 11204,
+                "duration_ms": 2325,
+                "payload": {
+                  "target_id": "eq_diameter_CD",
+                  "color": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p4_3",
+                "gesture": "point_at",
+                "target_id": "eq_diameter_CD",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 8033,
+                "duration_ms": 5073
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_5",
+        "page_number": 5,
+        "title": "Step 5: Computing the Length of Chord AB",
+        "stage_goal": "Find distance d = OM from the origin to x + y = 1, then use Pythagoras in \u25b3OMA.",
+        "segments": [
+          {
+            "segment_id": "p5_seg1",
+            "narration_text": "5. Chord Length AB nikalna. Smart strategy: hamein A aur B ke coordinates nikalne ki zaroorat nahi hai! Bas center O se line x plus y minus 1 equals 0 ka distance d equals OM nikalte hain.",
+            "audio_url": "/demo-audio/hinglish_700cbe948f14dcd5b17fec25.wav",
+            "audio_duration_ms": 15893,
+            "operations": [
+              {
+                "op_id": "p5_op1",
+                "semantic_id": "p5_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 3332,
+                "payload": {
+                  "text": "5. Finding Chord Length |AB| Without Solving for A & B",
+                  "pageBadge": "Stage 5 of 7"
+                }
+              },
+              {
+                "op_id": "p5_op2",
+                "semantic_id": "p5_tip",
+                "op_type": "callout_note",
+                "start_offset_ms": 3589,
+                "duration_ms": 11279,
+                "payload": {
+                  "title": "Smart Strategy",
+                  "text": "Avoid solving for A and B! Find distance d = OM from O(0,0) to x + y - 1 = 0 instead.",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p5_seg2",
+            "narration_text": "Origin (0, 0) se point-to-line distance formula lagane par, d equals OM aata hai 1 upon root 2.",
+            "audio_url": "/demo-audio/hinglish_fbd472c35f9dfd4542e42e1b.wav",
+            "audio_duration_ms": 8427,
+            "operations": [
+              {
+                "op_id": "p5_op3",
+                "semantic_id": "eq_distance_OM",
+                "op_type": "render_equation",
+                "start_offset_ms": 187,
+                "duration_ms": 7491,
+                "payload": {
+                  "latex": "d = OM = \\frac{|0 + 0 - 1|}{\\sqrt{1^2 + 1^2}} = \\frac{1}{\\sqrt{2}}",
+                  "label": "Center-to-Chord Distance",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p5_1",
+                "gesture": "point_at",
+                "target_id": "eq_distance_OM",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3371,
+                "duration_ms": 4494
+              }
+            ]
+          },
+          {
+            "segment_id": "p5_seg3",
+            "narration_text": "Ab right triangle OMA mein Pythagoras lagao: half-chord AM equals root of r squared minus d squared, yani root of 4 minus half, jo aata hai root 7 by 2.",
+            "audio_url": "/demo-audio/hinglish_dd2ac7dd3ccfc55492429157.wav",
+            "audio_duration_ms": 12181,
+            "operations": [
+              {
+                "op_id": "p5_op4",
+                "semantic_id": "eq_pythagoras_AM",
+                "op_type": "render_equation",
+                "start_offset_ms": 210,
+                "duration_ms": 9451,
+                "payload": {
+                  "latex": "AM = \\sqrt{r^2 - d^2} = \\sqrt{2^2 - \\left(\\frac{1}{\\sqrt{2}}\\right)^2} = \\sqrt{4 - \\frac{1}{2}} = \\sqrt{\\frac{7}{2}}",
+                  "label": "Pythagoras in \u25b3OMA",
+                  "tone": "normal"
+                }
+              },
+              {
+                "op_id": "p5_op6",
+                "semantic_id": "p5_arrow_link",
+                "op_type": "connect_arrow",
+                "start_offset_ms": 7141,
+                "duration_ms": 3780,
+                "payload": {
+                  "from_id": "eq_distance_OM",
+                  "to_id": "eq_pythagoras_AM",
+                  "color": "blue",
+                  "label": "Substitute d"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p5_seg4",
+            "narration_text": "AM ko double karne par poori chord AB ki length milti hai: AB equals 2 times AM, yani root 14.",
+            "audio_url": "/demo-audio/hinglish_29e6172a859d0b6e9f4fce7c.wav",
+            "audio_duration_ms": 8320,
+            "operations": [
+              {
+                "op_id": "p5_op5",
+                "semantic_id": "eq_chord_AB",
+                "op_type": "render_equation",
+                "start_offset_ms": 173,
+                "duration_ms": 5893,
+                "payload": {
+                  "latex": "|AB| = 2 \\cdot AM = 2\\sqrt{\\frac{7}{2}} = \\sqrt{4 \\cdot \\frac{7}{2}} = \\sqrt{14}",
+                  "label": "Second Diagonal",
+                  "tone": "green"
+                }
+              },
+              {
+                "op_id": "p5_op7",
+                "semantic_id": "p5_hl_ab",
+                "op_type": "highlight_equation",
+                "start_offset_ms": 6067,
+                "duration_ms": 1907,
+                "payload": {
+                  "target_id": "eq_chord_AB",
+                  "color": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p5_2",
+                "gesture": "point_at",
+                "target_id": "eq_chord_AB",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 3120,
+                "duration_ms": 4680
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_6",
+        "page_number": 6,
+        "title": "Step 6: Computing the Area of Quadrilateral ADBC",
+        "stage_goal": "Use perpendicular diagonals AB and CD to calculate Area(ADBC) = 2\u221a14.",
+        "segments": [
+          {
+            "segment_id": "p6_seg1",
+            "narration_text": "6. Quadrilateral ADBC ka Area. Diagonals AB aur CD 90 degrees par milte hain, isliye ADBC do triangles mein bat jaata hai: triangle ACB aur triangle ADB.",
+            "audio_url": "/demo-audio/hinglish_47cdfcbba77f91c8c3417027.wav",
+            "audio_duration_ms": 13717,
+            "operations": [
+              {
+                "op_id": "p6_op1",
+                "semantic_id": "p6_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 2743,
+                "payload": {
+                  "text": "6. Area of Quadrilateral ADBC",
+                  "pageBadge": "Stage 6 of 7"
+                }
+              },
+              {
+                "op_id": "p6_op2",
+                "semantic_id": "p6_diagram_area",
+                "op_type": "draw_diagram",
+                "start_offset_ms": 2743,
+                "duration_ms": 10059,
+                "payload": {
+                  "diagram_id": "diag_p6",
+                  "bounds": {
+                    "xMin": -2.5,
+                    "xMax": 2.5,
+                    "yMin": -2.3,
+                    "yMax": 2.3
+                  },
+                  "primitive_ids": [
+                    "p6_circle",
+                    "p6_tri_top",
+                    "p6_tri_bot",
+                    "p6_diag_AB",
+                    "p6_diag_CD",
+                    "p6_ra",
+                    "p6_dist_AB",
+                    "p6_pt_A",
+                    "p6_pt_D",
+                    "p6_pt_B",
+                    "p6_pt_C"
+                  ],
+                  "primitives": [
+                    {
+                      "semantic_id": "p6_circle",
+                      "kind": "circle",
+                      "color": "muted",
+                      "params": {
+                        "cx": 0,
+                        "cy": 0,
+                        "r": 2
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_tri_top",
+                      "kind": "triangle",
+                      "color": "blue",
+                      "fill": "rgba(29, 78, 216, 0.10)",
+                      "params": {
+                        "points": [
+                          [
+                            -0.8228756555322954,
+                            1.8228756555322954
+                          ],
+                          [
+                            1.8228756555322954,
+                            -0.8228756555322954
+                          ],
+                          [
+                            1.4142135623730951,
+                            1.4142135623730951
+                          ]
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_tri_bot",
+                      "kind": "triangle",
+                      "color": "green",
+                      "fill": "rgba(21, 128, 61, 0.10)",
+                      "params": {
+                        "points": [
+                          [
+                            -0.8228756555322954,
+                            1.8228756555322954
+                          ],
+                          [
+                            1.8228756555322954,
+                            -0.8228756555322954
+                          ],
+                          [
+                            -1.4142135623730951,
+                            -1.4142135623730951
+                          ]
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_diag_AB",
+                      "kind": "segment",
+                      "color": "blue",
+                      "params": {
+                        "x1": -0.8228756555322954,
+                        "y1": 1.8228756555322954,
+                        "x2": 1.8228756555322954,
+                        "y2": -0.8228756555322954
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_diag_CD",
+                      "kind": "segment",
+                      "color": "green",
+                      "params": {
+                        "x1": -1.4142135623730951,
+                        "y1": -1.4142135623730951,
+                        "x2": 1.4142135623730951,
+                        "y2": 1.4142135623730951
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_ra",
+                      "kind": "angle_marker",
+                      "color": "red",
+                      "params": {
+                        "vertex": [
+                          0.5,
+                          0.5
+                        ],
+                        "p1": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "p2": [
+                          1.4142135623730951,
+                          1.4142135623730951
+                        ],
+                        "rightAngle": true,
+                        "radiusPx": 13
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_dist_AB",
+                      "kind": "distance_marker",
+                      "color": "blue",
+                      "params": {
+                        "p1": [
+                          -0.8228756555322954,
+                          1.8228756555322954
+                        ],
+                        "p2": [
+                          1.8228756555322954,
+                          -0.8228756555322954
+                        ],
+                        "label": "|AB| = \u221a14",
+                        "offsetPx": 26
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_A",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": -0.8228756555322954,
+                        "y": 1.8228756555322954,
+                        "label": "A",
+                        "labelOffset": [
+                          -16,
+                          -8
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_D",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": -1.4142135623730951,
+                        "y": -1.4142135623730951,
+                        "label": "D",
+                        "labelOffset": [
+                          -18,
+                          16
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_B",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 1.8228756555322954,
+                        "y": -0.8228756555322954,
+                        "label": "B",
+                        "labelOffset": [
+                          12,
+                          12
+                        ]
+                      }
+                    },
+                    {
+                      "semantic_id": "p6_pt_C",
+                      "kind": "point",
+                      "color": "primary",
+                      "params": {
+                        "x": 1.4142135623730951,
+                        "y": 1.4142135623730951,
+                        "label": "C",
+                        "labelOffset": [
+                          10,
+                          -10
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p6_1",
+                "gesture": "spotlight",
+                "target_id": "p6_tri_top",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 8230,
+                "duration_ms": 4801
+              }
+            ]
+          },
+          {
+            "segment_id": "p6_seg2",
+            "narration_text": "Triangle ACB aur triangle ADB ke areas add karne par milta hai half AB times CM plus half AB times MD.",
+            "audio_url": "/demo-audio/hinglish_9737358c7b5399efe0cdc7bf.wav",
+            "audio_duration_ms": 9643,
+            "operations": [
+              {
+                "op_id": "p6_op3",
+                "semantic_id": "eq_area_split",
+                "op_type": "render_equation",
+                "start_offset_ms": 201,
+                "duration_ms": 8839,
+                "payload": {
+                  "latex": "\\text{Area}(ADBC) = \\text{Area}(\\triangle ACB) + \\text{Area}(\\triangle ADB) = \\tfrac{1}{2}|AB|\\cdot CM + \\tfrac{1}{2}|AB|\\cdot MD",
+                  "label": "Triangle Decomposition",
+                  "tone": "normal"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p6_seg3",
+            "narration_text": "Half AB common lene par area ban jaata hai half times AB times CD. Root 14 aur 4 rakhne par final answer aata hai: 2 root 14 square units!",
+            "audio_url": "/demo-audio/hinglish_bbd332c3211e6d0663532a67.wav",
+            "audio_duration_ms": 12203,
+            "operations": [
+              {
+                "op_id": "p6_op4",
+                "semantic_id": "eq_area_diag",
+                "op_type": "render_equation",
+                "start_offset_ms": 0,
+                "duration_ms": 5511,
+                "payload": {
+                  "latex": "\\text{Area}(ADBC) = \\frac{1}{2} \\cdot |AB| \\cdot |CD| = \\frac{1}{2} \\cdot \\sqrt{14} \\cdot 4",
+                  "label": "Perpendicular Diagonals Formula",
+                  "tone": "blue"
+                }
+              },
+              {
+                "op_id": "p6_op5",
+                "semantic_id": "box_final_answer",
+                "op_type": "box_result",
+                "start_offset_ms": 5905,
+                "duration_ms": 5708,
+                "payload": {
+                  "latex": "\\text{Area}(ADBC) = 2\\sqrt{14} \\text{ sq. units}",
+                  "caption": "Final Answer (\u2248 7.483 sq. units)"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p6_2",
+                "gesture": "point_at",
+                "target_id": "box_final_answer",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 7479,
+                "duration_ms": 4330
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page_id": "page_7",
+        "page_number": 7,
+        "title": "Step 7: Verification & Key Takeaway",
+        "stage_goal": "Sanity-check the coordinates explicitly and summarize the core geometric shortcut.",
+        "segments": [
+          {
+            "segment_id": "p7_seg1",
+            "narration_text": "7. Verification aur Summary. Line x plus y equals 1 aur perpendicular y equals x ko solve karne par midpoint M(1/2, 1/2) aur C, D plus-minus root 2 comma root 2 milte hain, jo confirm karta hai ki CD equals 4 hai.",
+            "audio_url": "/demo-audio/hinglish_89c95548c142defef50d3024.wav",
+            "audio_duration_ms": 19520,
+            "operations": [
+              {
+                "op_id": "p7_op1",
+                "semantic_id": "p7_heading",
+                "op_type": "write_heading",
+                "start_offset_ms": 0,
+                "duration_ms": 4093,
+                "payload": {
+                  "text": "7. Verification & Summary",
+                  "pageBadge": "Stage 7 of 7"
+                }
+              },
+              {
+                "op_id": "p7_op2",
+                "semantic_id": "eq_verify_coords",
+                "op_type": "render_equation",
+                "start_offset_ms": 4408,
+                "duration_ms": 14168,
+                "payload": {
+                  "latex": "M\\left(\\tfrac{1}{2},\\tfrac{1}{2}\\right),\\; C(\\sqrt{2},\\sqrt{2}),\\; D(-\\sqrt{2},-\\sqrt{2}) \\;\\Rightarrow\\; |CD| = 4",
+                  "label": "Coordinate Check",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p7_seg2",
+            "narration_text": "Quadratic x squared plus (1 minus x) squared equals 4 solve karne par AB equals root 14 aata hai, aur area half times 4 times root 14 equals 2 root 14 verify hota hai.",
+            "audio_url": "/demo-audio/hinglish_2fe9cfe2d14a82e2bc87aa90.wav",
+            "audio_duration_ms": 14400,
+            "operations": [
+              {
+                "op_id": "p7_op3",
+                "semantic_id": "eq_verify_ab",
+                "op_type": "render_equation",
+                "start_offset_ms": 288,
+                "duration_ms": 12960,
+                "payload": {
+                  "latex": "x^2 + (1-x)^2 = 4 \\;\\Rightarrow\\; |AB| = \\sqrt{14} \\;\\Rightarrow\\; \\text{Area} = \\tfrac{1}{2}(4)(\\sqrt{14}) = 2\\sqrt{14} \\;\\checkmark",
+                  "label": "Algebraic Confirmation",
+                  "tone": "blue"
+                }
+              }
+            ],
+            "attention_cues": []
+          },
+          {
+            "segment_id": "p7_seg3",
+            "narration_text": "Teacher takeaway: jab bhi kisi question mein circle ki chord ka perpendicular bisector aaye, yaad rakho woh hamesha center se guzarkar diameter banata hai!",
+            "audio_url": "/demo-audio/hinglish_e4bf2ecf9b8594680c999832.wav",
+            "audio_duration_ms": 11307,
+            "operations": [
+              {
+                "op_id": "p7_op4",
+                "semantic_id": "p7_takeaway",
+                "op_type": "callout_note",
+                "start_offset_ms": 217,
+                "duration_ms": 10220,
+                "payload": {
+                  "title": "Teacher Takeaway",
+                  "text": "Whenever a problem mentions the perpendicular bisector of a chord of a circle, remember it passes through the center and forms a diameter!",
+                  "tone": "green"
+                }
+              }
+            ],
+            "attention_cues": [
+              {
+                "cue_id": "cue_p7_1",
+                "gesture": "point_at",
+                "target_id": "p7_takeaway",
+                "secondary_target_id": null,
+                "label": null,
+                "start_offset_ms": 2609,
+                "duration_ms": 7828
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total_duration_ms": 265789
+  }
+}

@@ -1,0 +1,155 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) *,
+  .dark,
+  .dark *
+));
+
+:root {
+  color-scheme: light dark;
+  --paper-bg: #FAF6EE;
+  --paper-desk: #EDE6D6;
+  --paper-rule: #E4DEC9;
+  --paper-margin: #E9B3B8;
+  --ink-primary: #1F2430;
+  --ink-muted: #5C6270;
+  --tutor-blue: #7C4A21;
+  --tutor-green: #15803D;
+  --tutor-red: #B91C1C;
+  --tutor-highlight: rgba(253, 224, 71, 0.38);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+  --paper-bg: #211A14;
+  --paper-desk: #16120E;
+  --paper-rule: #342920;
+  --paper-margin: #73403D;
+  --ink-primary: #F3EAE0;
+  --ink-muted: #B8A898;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:has(> head > meta[name="color-scheme"][content="light dark"]) {
+    --paper-bg: #211A14;
+    --paper-desk: #16120E;
+    --paper-rule: #342920;
+    --paper-margin: #73403D;
+    --ink-primary: #F3EAE0;
+    --ink-muted: #B8A898;
+  }
+}
+
+/* Keep offscreen PDF export sheet always in crisp light notebook paper mode */
+[data-pdf-root],
+[data-pdf-page] {
+  color-scheme: light;
+  --paper-bg: #FAF6EE;
+  --paper-desk: #EDE6D6;
+  --paper-rule: #E4DEC9;
+  --paper-margin: #E9B3B8;
+  --ink-primary: #1F2430;
+  --ink-muted: #5C6270;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.font-handwriting {
+  font-family: 'Patrick Hand', 'Caveat', 'Comic Sans MS', cursive, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.font-heading-hand {
+  font-family: 'Caveat', 'Patrick Hand', cursive, sans-serif;
+}
+
+.font-ui {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Warm ruled notebook paper surface (adapts cleanly to dark mode) */
+.notebook-paper {
+  background-color: var(--paper-bg);
+  color: var(--ink-primary);
+  background-image:
+    linear-gradient(to right, transparent 62px, var(--paper-margin) 62px, var(--paper-margin) 63.5px, transparent 63.5px),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 35px,
+      var(--paper-rule) 35px,
+      var(--paper-rule) 36px
+    );
+  background-position: 0 24px;
+  box-shadow:
+    0 12px 32px -12px rgba(15, 23, 42, 0.22),
+    0 2px 6px rgba(15, 23, 42, 0.08),
+    inset 0 0 0 1px rgba(148, 163, 184, 0.22);
+}
+
+@media (max-width: 640px) {
+  .notebook-paper {
+    background-image:
+      linear-gradient(to right, transparent 28px, var(--paper-margin) 28px, var(--paper-margin) 29px, transparent 29px),
+      repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 35px,
+        var(--paper-rule) 35px,
+        var(--paper-rule) 36px
+      );
+  }
+}
+
+.katex-display {
+  margin: 0.5rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.katex {
+  font-size: 1.08em;
+}
+
+.progressive-clip {
+  will-change: clip-path, opacity;
+}
+
+@keyframes gentleGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(29, 78, 216, 0.12);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.08);
+  }
+}
+
+.active-op-ring {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: gentleGlow 2.4s ease-in-out infinite;
+  }
+}
+
+[data-pdf-page] .pdf-hide {
+  display: none !important;
+}
+
+[data-pdf-page] .katex-display {
+  overflow: visible !important;
+  font-size: 0.94em;
+}

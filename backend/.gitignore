@@ -1,0 +1,25 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets & Local Env
+.env
+.env.*
+!.env.example
+
+# Local Runtime Data & Heavy Model Weights (anchored to backend root, not app/storage/)
+/models/
+/storage/
+*.db
+*.sqlite3
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
